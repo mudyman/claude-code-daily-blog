@@ -1,15 +1,9 @@
 {
-  "last_topic_slug": "claude-directory",
-  "last_topic_index": 22,
-  "last_published_date": "2026-12-06",
+  "last_topic_slug": "legal-and-compliance",
+  "last_topic_index": 23,
+  "last_published_date": "2026-12-07",
   "cycle_number": 10,
   "history": [
-    {
-      "date": "2026-08-27",
-      "topic": "legal-and-compliance",
-      "index": 23,
-      "cycle": 6
-    },
     {
       "date": "2026-08-28",
       "topic": "changelog",
@@ -602,6 +596,12 @@
       "date": "2026-12-06",
       "topic": "claude-directory",
       "index": 22,
+      "cycle": 10
+    },
+    {
+      "date": "2026-12-07",
+      "topic": "legal-and-compliance",
+      "index": 23,
       "cycle": 10
     }
   ]
