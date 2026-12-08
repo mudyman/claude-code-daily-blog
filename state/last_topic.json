@@ -1,15 +1,9 @@
 {
-  "last_topic_slug": "legal-and-compliance",
-  "last_topic_index": 23,
-  "last_published_date": "2026-12-07",
+  "last_topic_slug": "changelog",
+  "last_topic_index": 24,
+  "last_published_date": "2026-12-08",
   "cycle_number": 10,
   "history": [
-    {
-      "date": "2026-08-28",
-      "topic": "changelog",
-      "index": 24,
-      "cycle": 6
-    },
     {
       "date": "2026-08-29",
       "topic": "overview",
@@ -602,6 +596,12 @@
       "date": "2026-12-07",
       "topic": "legal-and-compliance",
       "index": 23,
+      "cycle": 10
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "changelog",
+      "index": 24,
       "cycle": 10
     }
   ]
