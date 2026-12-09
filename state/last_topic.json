@@ -1,15 +1,9 @@
 {
-  "last_topic_slug": "changelog",
-  "last_topic_index": 24,
-  "last_published_date": "2026-12-08",
-  "cycle_number": 10,
+  "last_topic_slug": "overview",
+  "last_topic_index": 0,
+  "last_published_date": "2026-12-09",
+  "cycle_number": 11,
   "history": [
-    {
-      "date": "2026-08-29",
-      "topic": "overview",
-      "index": 0,
-      "cycle": 7
-    },
     {
       "date": "2026-08-30",
       "topic": "quickstart",
@@ -603,6 +597,12 @@
       "topic": "changelog",
       "index": 24,
       "cycle": 10
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "overview",
+      "index": 0,
+      "cycle": 11
     }
   ]
 }
