@@ -1,15 +1,9 @@
 {
-  "last_topic_slug": "quickstart",
-  "last_topic_index": 1,
-  "last_published_date": "2026-12-10",
+  "last_topic_slug": "setup",
+  "last_topic_index": 2,
+  "last_published_date": "2026-12-11",
   "cycle_number": 11,
   "history": [
-    {
-      "date": "2026-08-31",
-      "topic": "setup",
-      "index": 2,
-      "cycle": 7
-    },
     {
       "date": "2026-09-01",
       "topic": "features-overview",
@@ -602,6 +596,12 @@
       "date": "2026-12-10",
       "topic": "quickstart",
       "index": 1,
+      "cycle": 11
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "setup",
+      "index": 2,
       "cycle": 11
     }
   ]
