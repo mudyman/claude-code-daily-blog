@@ -1,15 +1,9 @@
 {
-  "last_topic_slug": "common-workflows",
-  "last_topic_index": 5,
-  "last_published_date": "2026-12-15",
+  "last_topic_slug": "best-practices",
+  "last_topic_index": 6,
+  "last_published_date": "2026-12-16",
   "cycle_number": 11,
   "history": [
-    {
-      "date": "2026-09-04",
-      "topic": "best-practices",
-      "index": 6,
-      "cycle": 7
-    },
     {
       "date": "2026-09-05",
       "topic": "how-claude-code-works",
@@ -602,6 +596,12 @@
       "date": "2026-12-15",
       "topic": "common-workflows",
       "index": 5,
+      "cycle": 11
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "best-practices",
+      "index": 6,
       "cycle": 11
     }
   ]
