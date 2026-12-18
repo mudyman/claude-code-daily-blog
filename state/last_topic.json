@@ -1,15 +1,9 @@
 {
-  "last_topic_slug": "how-claude-code-works",
-  "last_topic_index": 7,
-  "last_published_date": "2026-12-17",
+  "last_topic_slug": "memory",
+  "last_topic_index": 8,
+  "last_published_date": "2026-12-18",
   "cycle_number": 11,
   "history": [
-    {
-      "date": "2026-09-06",
-      "topic": "memory",
-      "index": 8,
-      "cycle": 7
-    },
     {
       "date": "2026-09-07",
       "topic": "settings",
@@ -602,6 +596,12 @@
       "date": "2026-12-17",
       "topic": "how-claude-code-works",
       "index": 7,
+      "cycle": 11
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "memory",
+      "index": 8,
       "cycle": 11
     }
   ]
