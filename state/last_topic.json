@@ -1,15 +1,9 @@
 {
-  "last_topic_slug": "settings",
-  "last_topic_index": 9,
-  "last_published_date": "2026-12-19",
+  "last_topic_slug": "permission-modes",
+  "last_topic_index": 10,
+  "last_published_date": "2026-12-20",
   "cycle_number": 11,
   "history": [
-    {
-      "date": "2026-09-08",
-      "topic": "permission-modes",
-      "index": 10,
-      "cycle": 7
-    },
     {
       "date": "2026-09-09",
       "topic": "context-window",
@@ -602,6 +596,12 @@
       "date": "2026-12-19",
       "topic": "settings",
       "index": 9,
+      "cycle": 11
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "permission-modes",
+      "index": 10,
       "cycle": 11
     }
   ]
